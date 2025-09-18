@@ -7,6 +7,9 @@ from typing import Any, overload
 
 
 class ClickHouseType:
+    """
+    Base class for all Click House data types
+    """
     name: str = ""
     case_insensitive: int = 0
     alias_to: str = ""
@@ -26,6 +29,9 @@ class ClickHouseType:
 
 
 class StaticClickHouseType(ClickHouseType):
+    """
+    Base Static class for all Static Click House data types
+    """
     def __repr__(self) -> str:
         return self.name
 
